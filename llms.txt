@@ -1,0 +1,9 @@
+# iPhone apps by Ahmed Abdelaal
+
+> Small, private iPhone apps in English and Arabic. Each site below has its own llms.txt.
+
+## Apps
+- [UPDF: Sign & Compress PDF](https://captain826.github.io/updf-app/): resize photos to an exact KB size, sign and fill PDFs, compress and convert files, offline. [llms.txt](https://captain826.github.io/updf-app/llms.txt)
+- [Silence: Stop Overthinking](https://captain826.github.io/silence-app/): three taps, one short guided exercise for everyday overthinking; self-help, not therapy. [llms.txt](https://captain826.github.io/silence-app/llms.txt)
+- [DO: Daily Goal Planner](https://captain826.github.io/do-daily/): one action a day, honest goal progress and reviews; free, no account. [llms.txt](https://captain826.github.io/do-daily/llms.txt)
+- [Fitty: Health & Fitness](https://captain826.github.io/fitty-app/): training, nutrition and progress in one place, Arabic and English, Gulf App Stores. [llms.txt](https://captain826.github.io/fitty-app/llms.txt)

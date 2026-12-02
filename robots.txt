@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Sitemap: https://captain826.github.io/updf-app/sitemap.xml
+Sitemap: https://captain826.github.io/silence-app/sitemap.xml
+Sitemap: https://captain826.github.io/do-daily/sitemap.xml
+Sitemap: https://captain826.github.io/fitty-app/sitemap.xml
