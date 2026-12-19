@@ -4,3 +4,5 @@ Sitemap: https://captain826.github.io/updf-app/sitemap.xml
 Sitemap: https://captain826.github.io/silence-app/sitemap.xml
 Sitemap: https://captain826.github.io/do-daily/sitemap.xml
 Sitemap: https://captain826.github.io/fitty-app/sitemap.xml
+Sitemap: https://captain826.github.io/innerline/sitemap.xml
+Sitemap: https://captain826.github.io/sitemap-root.xml
