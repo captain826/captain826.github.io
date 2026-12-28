@@ -1,0 +1,20 @@
+# Innerline
+
+> Innerline is an iPhone app for practising real conversations. Choose a scenario, answer aloud or in writing, and read feedback tied to your own words. Guided role-play lets you practise answering pushback.
+
+## Pages
+
+- [Innerline (English)](https://captain826.github.io/innerline/): app overview and existing conversation resources.
+- [Innerline (العربية)](https://captain826.github.io/innerline/ar/): نبذة عن التطبيق وأدلة للمحادثات.
+- [Questions and answers](https://captain826.github.io/innerline/faq.html): scenarios, feedback, delivery and retries.
+- [أسئلة وأجوبة](https://captain826.github.io/innerline/ar/faq.html): المواقف والملاحظات وطريقة الإلقاء وإعادة المحاولة.
+- [Guides](https://captain826.github.io/innerline/guides/index.html): giving a leadership update and giving specific feedback.
+- [أدلة التدريب](https://captain826.github.io/innerline/ar/guides/index.html): تقديم تحديث للإدارة وتقديم ملاحظات محددة.
+- [Support](https://innerline-bm4kqb.v2.appdeploy.ai/support.html)
+- [Privacy Policy](https://innerline-bm4kqb.v2.appdeploy.ai/privacy-policy.html)
+- [App Store](https://apps.apple.com/sa/app/innerline/id6822684546?uo=4)
+
+## FAQ
+
+- Can I type my response? Yes. You can answer a practice scenario by typing or speaking.
+- Can I try again? Yes. You can retry immediately and compare attempts when they can be compared.
