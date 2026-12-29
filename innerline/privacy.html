@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innerline Privacy Policy</title>
+<meta name="description" content="Privacy policy for Innerline, a private, on-device practice app with no account, no cloud sync and no analytics.">
+<link rel="canonical" href="https://captain826.github.io/innerline/privacy.html">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;font:17px/1.65 -apple-system,'Segoe UI',Tahoma,Arial,sans-serif}
+main{max-width:720px;margin:auto;padding:24px 16px 48px}
+section + section{border-block-start:1px solid;padding-block-start:16px;margin-block-start:32px}
+h1,h2{line-height:1.25} h3{margin-block-end:4px}
+ul{padding-inline-start:24px}
+</style>
+</head>
+<body>
+<main>
+<h1>Innerline Privacy Policy</h1>
+<p>Effective date: December 29, 2026</p>
+<p>This page describes Innerline 1.0.4 and later. Innerline 1.0.3 and earlier link to <a href="https://innerline-bm4kqb.v2.appdeploy.ai/privacy-policy.html">the earlier page</a>.</p>
+<p><a href="support.html">Support</a></p>
+<section>
+<p>Innerline is developed by Ahmad Aly. This policy explains, in plain language, exactly what Innerline does and does not do with your information. If anything here ever stops matching the app’s actual behavior, that is a bug in this document, not a change in what you agreed to — please contact us at aaly9804@gmail.com.</p>
+</section>
+<section>
+<h2>The short version</h2>
+<p>Innerline does not collect, transmit, sell, or share any of your data with anyone, including us. There is no account, no cloud sync, no analytics, and no advertising. Everything you do in Innerline — your reflections, practice responses, recordings, and progress — stays on your device, under your control, until you delete it.</p>
+</section>
+<section>
+<h2>What Innerline stores, and where</h2>
+<p>Innerline stores your coaching data — your name, your profile direction and values, the words you wrote about when you feel confident, earlier reflections, pattern insights, practice attempts and transcripts, retry comparisons, earlier field missions, AI feedback, training plans, a talk in progress (your topic, three words and what you said, until you finish or delete it, and only while saving is on), the sentences you chose to keep, and your privacy and AI-coaching preferences — in a single local file inside your iPhone’s Application Support storage area. That file is:</p>
+<ul>
+  <li>written with complete file protection (NSFileProtectionComplete), meaning it is encrypted at rest by iOS and unreadable while your device is locked;</li>
+  <li>excluded from iCloud and iTunes/Finder backup, so it never leaves your device even as part of a routine device backup;</li>
+  <li>written using atomic writes, so a partial write can never corrupt or silently merge with old data.</li>
+</ul>
+<p>If that file is ever damaged, or holds a record Innerline cannot read, Innerline tries to keep a recovery copy of the original beside it (keeping a sentence removes only the talk from a copy that can be read; the rest of your older history in it stays until you delete it), with the same file protection and backup exclusion, so your history is never silently overwritten. Usually only the newest recovery copy is kept; when the whole file cannot be read at all, older copies may stay as well. A copy that can be read follows the same privacy rules as the main file: role-play conversations are removed from it, and while “Save practice transcripts” is off its transcripts and AI feedback, the spoken filler words, the sentences you kept and what was said in a talk in progress are removed too. A copy that cannot be read at all cannot be cleaned: while “Save practice transcripts” is off it is deleted, otherwise it stays as it is. Deleting a reflection, pattern insight, practice attempt, field outcome, kept sentence or talk in progress, clearing your history, or resetting Innerline also deletes the recovery copies.</p>
+<p>We — the developer — never receive a copy of this file. There is no server for Innerline to talk to.</p>
+</section>
+<section>
+<h2>Microphone and speech recognition</h2>
+<p>If you choose to rehearse a scenario by speaking instead of typing, Innerline uses your device’s microphone to record your practice response and Apple’s on-device Speech framework to transcribe it. Specifically:</p>
+<ul>
+  <li>Recording only starts when you deliberately tap to begin a practice session — never in the background and never without your action.</li>
+  <li>Transcription is requested with on-device recognition required and only proceeds if your device’s speech recognizer confirms on-device recognition is supported. If on-device transcription is not available, Innerline does not fall back to server-based transcription — it tells you transcription is unavailable and asks you to type or paste your response instead. Your audio is never sent to Apple’s or anyone else’s servers for transcription by this app. If your iPhone does not yet have Apple’s on-device speech model, iOS can download the model once when you allow it; that download carries none of your words.</li>
+  <li>If microphone or speech-recognition permission is denied, you can still use Innerline fully by typing or pasting your response.</li>
+</ul>
+<p>Voice recordings are deleted automatically right after feedback is generated, unless you have turned on “Keep voice recordings” in the You tab. If you do keep a recording, it is stored in an app-private folder with complete file protection and excluded from backup, exactly like the rest of your coaching data, and it stays there only until you delete it or turn the setting back off (which removes existing kept recordings).</p>
+<p>Audio from a talk is never kept, whatever this setting says. The sound of a take waits on this iPhone only until you delete it or leave that screen. The words are kept only until you finish or delete the talk, apart from the one sentence you choose to keep. That sentence is saved with its topic, your three words, the kind of talk, the date, the sentence number where your main point came in your first and in your last try (numbers, not words) and, later, the date and result of the one-week check.</p>
+<p>Similarly, if you turn off “Save practice transcripts,” Innerline stops storing the text of what you said. Stored feedback then keeps the skill levels, each with a fixed built-in description and next step, and plain counts (such as how many words) — never your words, quotes from them, the suggested rewrite, or anything the AI wrote about your answer. Innerline still keeps each answer’s date, its scenario and how long it was, and, for a spoken answer, the measured delivery numbers (pace, pauses, how many filler words and when, and pitch and volume variation) without the filler words themselves. Feedback you see right after an answer can still show the AI’s full comments until you leave the screen; turning the setting off also removes these from feedback stored earlier.</p>
+</section>
+<section>
+<h2>What Innerline does not do</h2>
+<ul>
+  <li>No account or sign-in. Innerline has no concept of a user account, username, email, or password.</li>
+  <li>No cloud sync. Your data is never uploaded to any server, including one operated by us.</li>
+  <li>No analytics or tracking. Innerline includes no analytics SDK, crash reporter, advertising SDK, or any other third-party library that observes your usage. Innerline’s App Privacy declaration states no tracking, no tracking domains and no collected data types. It declares one system API category, UserDefaults, used only to remember which app version last asked you for an App Store rating; nothing about you is stored there.</li>
+  <li>No sharing with third parties. Because nothing is collected, there is nothing to share, sell, or disclose to advertisers, data brokers, or any other company.</li>
+  <li>No profiling or automated decision-making that produces legal or similarly significant effects about you.</li>
+  <li>No internet connection required. Innerline works entirely offline.</li>
+</ul>
+</section>
+<section>
+<h2>On-device AI coaching</h2>
+<p>On iPhones that support Apple Intelligence, Innerline can use Apple’s on-device language model to give feedback on your answers, play the other person in a role-play, suggest a 7-day plan, and write a weekly review. This is off by default. It only runs after you turn on “AI coaching” in the You tab, and you can turn it off again at any time.</p>
+<ul>
+  <li>It runs on your iPhone. Innerline does not send the text the model reads to us or to anyone else, and makes no network request for AI coaching.</li>
+  <li>No third-party AI service. Innerline does not use ChatGPT, OpenAI, Google, Anthropic or any other outside AI provider. The only model is the one built into iOS by Apple, and no data is sent to a company for AI processing.</li>
+  <li>You choose what it may read, with one switch per category. “Profile (goal and values)” covers your goal, your values and the words you wrote about when you feel confident, and tailors answer feedback, plans and reviews (role-plays do not use it). The “Reflections” and “Mission outcomes” switches appear only while older entries exist. “Reflections” covers that you wrote reflections; their words are never given to the AI, and pattern insights use built-in rules. “Practice attempts” covers the answer you submit for feedback, everything you say in a role-play and, in a talk, your topic, three words and what you say in your first try. Plans and reviews use only the scenario, date and skill levels of your older answers, never their words. “Mission outcomes” covers that missions were completed; their words are never given to the AI. Kept sentences are never part of any category.</li>
+  <li>A category you switch off is left out of the next request. With “Practice attempts” off, answer feedback and role-plays use built-in rules and the scripted counterpart; with “Reflections” off, pattern insights use built-in rules. Deleted items are never included. The words of earlier practice answers are never given to the AI.</li>
+  <li>Every result is labelled. AI results say “On-device AI”. When AI coaching is off, your device does not support it, or a response does not pass Innerline’s evidence checks, you get coaching from built-in rules, labelled “Rule-based”.</li>
+  <li>Distress language pauses coaching. Innerline checks your text for it on the device before any AI request; if it finds some, coaching pauses and Innerline suggests reaching out to someone you trust or local emergency services. This also applies to your goal and the words you write about when you feel confident (nothing is saved while it applies), and in a talk the sentence that triggered it is left out; the topic, words and earlier takes stay until you finish or delete the talk. Text the AI writes is checked the same way, and a result that matches is replaced by built-in rules.</li>
+  <li>Saved like everything else. AI feedback and plans are stored in the same local file and are deleted with the items they came from, or when you clear your history or reset Innerline. Weekly reviews are not stored: each one is written when you open Progress and kept only in memory while Innerline is open.</li>
+  <li>Role-play conversations are not saved. A rehearsal and its assessment stay on screen only until you close it.</li>
+  <li>It can be wrong. Innerline coaches communication skills. It does not diagnose or provide therapy.</li>
+</ul>
+</section>
+<section>
+<h2>Your controls</h2>
+<p>At any time and without contacting us, you can:</p>
+<ul>
+  <li>turn “Save practice transcripts” off or on in the You tab (turning it off removes the text of earlier answers and a talk in progress from storage; while it is off, a talk is held in memory only and is gone when you close the app; sentences you chose to keep stay until you delete them);</li>
+  <li>turn “Keep voice recordings” off or on (turning it off deletes existing kept recordings);</li>
+  <li>turn “AI coaching” off or on, and choose which categories it may read;</li>
+  <li>turn “Use older reflections for patterns” off or on, shown only while older reflections exist (turning it off removes existing pattern insights);</li>
+  <li>delete any individual reflection (in the You tab, or read it first on Progress, under “Older entries”), pattern insight, practice attempt, or voice recording, a field outcome from an earlier mission (on Progress, under “Field outcomes”), a sentence you kept (on Progress, under “Your sentences”), or a talk in progress;</li>
+  <li>delete all voice recordings at once;</li>
+  <li>clear your entire history, including kept sentences and a talk in progress, and start fresh;</li>
+  <li>reset Innerline completely, permanently deleting all your coaching data (the only thing that stays is which app version last asked you for a rating).</li>
+</ul>
+<p>These actions happen immediately, on your device, and are not reversible — there is no backup copy for us to restore from, because we never had one. The only copy that can exist is the recovery copy of a damaged file described above, which stays on your iPhone and is deleted as described. If Innerline cannot delete a voice recording or a recovery copy, it says so and you can try again.</p>
+</section>
+<section>
+<h2>Children’s privacy</h2>
+<p>Innerline is not directed at children and does not knowingly collect any information from anyone, including children, because it does not collect information from anyone at all. Since there is no account system and no data transmission, there is no mechanism by which a child’s personal information could reach us, except an email that someone chooses to send us.</p>
+</section>
+<section>
+<h2>Third-party services</h2>
+<p>Innerline does not integrate any third-party analytics, advertising, or backend service. The only frameworks it relies on are Apple’s own iOS system frameworks (for audio recording, on-device speech recognition, on-device language-model coaching, and local file storage), which run entirely on your device under Apple’s own operating-system privacy protections.</p>
+</section>
+<section>
+<h2>Changes to this policy</h2>
+<p>If Innerline’s data practices ever change — for example, if a future version adds an optional cloud feature — we will update this policy before that version ships, describe the change in plain language, and, for any change that is not purely cosmetic, make sure it requires your explicit opt-in rather than being silently enabled. The effective date at the top of this page will always reflect the most recent change.</p>
+</section>
+<section>
+<h2>Contact</h2>
+<p>Questions about this policy or how Innerline handles your data can be sent to aaly9804@gmail.com.</p>
+</section>
+</main>
+</body>
+</html>
